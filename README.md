@@ -1,12 +1,12 @@
-<!-- Large Pink & Blue Gradient Wave Header with Animated Typing -->
+<!-- Top Pixel-Art Hero Banner -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff6b9e,50:a855f7,100:3b82f6&height=220&section=header&text=Hello%20World%2C%20I'm%20Nouran!%20%F0%9F%91%8B&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Engineer%20%7C%20Generative%20AI%20%7C%20NLP%20%26%20CV%20%7C%20Business%20Intelligence&descSize=18&descAlignY=62" width="100%" />
+  <img src="https://raw.githubusercontent.com/Nouranessam116/Nouranessam116/main/Coding%20vibes.jpg" width="85%" alt="Nouran Coding Banner" />
 </div>
 
-<!-- Animated Sub-Header Typing -->
+<!-- Animated Typing Header (Pink & Blue) -->
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=EC4899&center=true&vCenter=true&width=750&lines=Building+Generative+Models+(cGAN%2C+VAE%2C+NADE)+%F0%9F%A4%96;NTI+Scholar+in+NLP+%26+ITI+Scholar+in+BI+%F0%9F%8E%93;Turning+Data+into+Intelligent+Systems+%E2%9C%A8" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=1000&color=EC4899&center=true&vCenter=true&width=750&lines=Hello+World%2C+I'm+Nouran+Essam!+%F0%9F%91%8B;AI+%26+Data+Science+Engineer+%F0%9F%A4%96;Generative+AI+(cGAN%2C+VAE%2C+NADE)+%E2%9C%A8;NTI+NLP+Scholar+%26+ITI+BI+Scholar+%F0%9F%8E%93" alt="Typing SVG" />
   </a>
 </div>
 
@@ -35,13 +35,6 @@ I'm an **Artificial Intelligence undergraduate** at the **Faculty of Computers a
 - 👁️ **Computer Vision & NLP:** Built applied Computer Vision systems and completed specialized training in **Natural Language Processing (NLP)** through the **NTI Scholarship**.
 - 📊 **Business Intelligence & Data Analytics:** Certified in **BI** via the **ITI Scholarship**, experienced in ETL pipelines, Data Warehousing, and interactive dashboards.
 - 🧠 **Software Engineering Mindset:** Focused on Clean Code, SOLID principles, Design Patterns, UML, and scalable architectures.
-
-<!-- Large Aesthetic Pixel-Art Coding GIF (Matching your vibe!) -->
-<div align="center">
-  <br/>
-  <img src="https://media.giphy.com/media/L1R1tvI9svkIWwpVYr/giphy.gif" width="75%" alt="Pixel Art Coding Girl" style="border-radius: 15px;" />
-  <br/>
-</div>
 
 <!-- Pink & Blue Animated Divider -->
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
