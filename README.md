@@ -1,6 +1,6 @@
 <!-- Top Pixel-Art Hero Banner -->
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Nouranessam116/Nouranessam116/main/Coding%20vibes.jpg" width="50%" alt="Nouran Coding Banner" />
+  <img src="https://raw.githubusercontent.com/Nouranessam116/Nouranessam116/main/Coding%20vibes.jpg" width="20%" alt="Nouran Coding Banner" />
 </div>
 
 <!-- Animated Typing Header (Pink & Blue) -->
@@ -69,4 +69,10 @@ I'm an **Artificial Intelligence undergraduate** at the **Faculty of Computers a
 ![CSS3](https://img.shields.io/badge/CSS3-3B82F6?style=for-the-badge&logo=css3&logoColor=white)
 
 #### **Data Analysis, Databases & BI**
-![SQL](
+![SQL Server](https://img.shields.io/badge/SQL_Server-EC4899?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+![Microsoft SQLBI](https://img.shields.io/badge/Microsoft_SQLBI-3B82F6?style=for-the-badge&logo=microsoft&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-EC4899?style=for-the-badge&logo=powerbi&logoColor=white)
+![Tableau](https://img.shields.io/badge/Tableau-3B82F6?style=for-the-badge&logo=tableau&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel_Analysis-EC4899?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-3B82F6?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-EC4899?style=for-the-badge&logo=numpy&logoColor=white)
