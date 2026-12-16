@@ -1,6 +1,6 @@
 <!-- Top Pixel-Art Hero Banner -->
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Nouranessam116/Nouranessam116/main/Coding%20vibes.jpg" width="20%" alt="Nouran Coding Banner" />
+  <img src="https://raw.githubusercontent.com/Nouranessam116/Nouranessam116/main/Coding%20vibes.jpg" width="40%" alt="Nouran Coding Banner" />
 </div>
 
 <!-- Animated Typing Header (Pink & Blue) -->
