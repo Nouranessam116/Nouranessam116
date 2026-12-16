@@ -1,6 +1,6 @@
 <!-- Top Pixel-Art Hero Banner -->
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Nouranessam116/Nouranessam116/main/Coding%20vibes.jpg" width="85%" alt="Nouran Coding Banner" />
+  <img src="https://raw.githubusercontent.com/Nouranessam116/Nouranessam116/main/Coding%20vibes.jpg" width="50%" alt="Nouran Coding Banner" />
 </div>
 
 <!-- Animated Typing Header (Pink & Blue) -->
@@ -69,30 +69,4 @@ I'm an **Artificial Intelligence undergraduate** at the **Faculty of Computers a
 ![CSS3](https://img.shields.io/badge/CSS3-3B82F6?style=for-the-badge&logo=css3&logoColor=white)
 
 #### **Data Analysis, Databases & BI**
-![SQL](https://img.shields.io/badge/SQL-EC4899?style=for-the-badge&logo=mysql&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-3B82F6?style=for-the-badge&logo=powerbi&logoColor=white)
-![Tableau](https://img.shields.io/badge/Tableau-EC4899?style=for-the-badge&logo=tableau&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-3B82F6?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-EC4899?style=for-the-badge&logo=numpy&logoColor=white)
-
-</div>
-
-<br/>
-
-**Core Concepts & Methodologies:**  
-`Generative Models (cGAN, VAE, NADE)` • `Computer Vision` • `NLP` • `LLMs & RAG` • `ETL & Data Warehousing (SSIS, SSAS, SSRS)` • `OOP & Design Patterns` • `SOLID Principles` • `Data Structures & UML`
-
-<!-- Pink & Blue Animated Divider -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-### 📊 GitHub Analytics
-
-<p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=Nouranessam116&show_icons=true&title_color=ec4899&icon_color=3b82f6&text_color=4b5563&bg_color=ffffff&border_color=f472b6" />
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nouranessam116&layout=compact&title_color=3b82f6&text_color=4b5563&bg_color=ffffff&border_color=60a5fa" />
-</p>
-
-<!-- Pink & Blue Animated Footer Wave -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3b82f6,50:a855f7,100:ff6b9e&height=120&section=footer" width="100%" />
-</div>
+![SQL](
